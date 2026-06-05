@@ -80,7 +80,28 @@
     letter-spacing: -0.5px;
     color: var(--text-main);
   }
-  
+
+  .done-btn {
+    background: var(--purple);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 10px 22px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(200,75,240,0.35);
+    transition: transform .15s, box-shadow .15s;
+    text-decoration: none;
+    display: inline-block;
+  }
+
+  .done-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 22px rgba(200,75,240,0.45);
+  }
+
   .app-card {
     background: var(--card-bg);
     backdrop-filter: blur(20px);
@@ -313,6 +334,7 @@
 
   <div class="header">
     <h1>Privacy Policy</h1>
+    <a href="#" class="done-btn">Done</a>
   </div>
 
   <div class="app-card">
@@ -430,12 +452,135 @@
     </div>
   </div>
 
+  <!-- IN-APP PURCHASES -->
+  <div class="section-label">In-App Purchases</div>
+  <div class="section-card">
+    <div class="section-item">
+      <div class="item-icon icon-purple">🛍️</div>
+      <div class="item-content">
+        <h3>One-Time Purchases</h3>
+        <p>5 additional animal packs (Sea, Dinosaurs, Transport, Space, Fruits) and a Memory Matching game. Each pack contains 10 animals with facts in three languages. Price: $1.99 each.</p>
+      </div>
+    </div>
+    <div class="section-item">
+      <div class="item-icon icon-green">♾️</div>
+      <div class="item-content">
+        <h3>Yours Forever, Across All Devices</h3>
+        <p>All purchases are non-consumable: once purchased, content is unlocked permanently across all your Apple devices sharing the same Apple ID.</p>
+      </div>
+    </div>
+    <div class="section-item">
+      <div class="item-icon icon-blue">↩️</div>
+      <div class="item-content">
+        <h3>Restore Purchases</h3>
+        <p>The "Restore Purchases" button is available in Settings. It contacts Apple App Store to restore your purchases on a new device or after reinstalling the app.</p>
+      </div>
+    </div>
+    <div class="section-item">
+      <div class="item-icon icon-green">👨‍👩‍👧‍👦</div>
+      <div class="item-content">
+        <h3>Family Sharing</h3>
+        <p>All purchases support Apple Family Sharing — purchased content is automatically available to family members on their Apple devices at no extra cost.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAYMENT PROCESSING -->
+  <div class="section-label">Payment Processing</div>
+  <div class="section-card">
+    <div class="section-item">
+      <div class="item-icon icon-blue">🍎</div>
+      <div class="item-content">
+        <h3>Apple Only</h3>
+        <p>All payments are processed exclusively through Apple App Store (StoreKit). We never receive or store card numbers, cardholder names, email addresses, or IP addresses.</p>
+      </div>
+    </div>
+    <div class="section-item">
+      <div class="item-icon icon-purple">📱</div>
+      <div class="item-content">
+        <h3>What's Stored Locally</h3>
+        <p>Only the list of purchased pack IDs is stored on your device (in UserDefaults). No purchase data is ever sent to third-party servers.</p>
+      </div>
+    </div>
+    <div class="section-item">
+      <div class="item-icon icon-pink">💸</div>
+      <div class="item-content">
+        <h3>Refunds</h3>
+        <p>All refunds are handled by Apple. Visit reportaproblem.apple.com → sign in with your Apple ID → select the purchase and request a refund. The developer cannot issue refunds directly.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- PARENTAL CONTROLS -->
+  <div class="section-label">Parental Controls</div>
+  <div class="section-card">
+    <div class="section-item">
+      <div class="item-icon icon-purple">⚙️</div>
+      <div class="item-content">
+        <h3>Parental Gate</h3>
+        <p>Access to Settings is protected by a parental gate: to open the menu, the gear button must be held for 7 seconds. This prevents accidental purchases by children.</p>
+      </div>
+    </div>
+    <div class="section-item">
+      <div class="item-icon icon-blue">📵</div>
+      <div class="item-content">
+        <h3>Screen Time</h3>
+        <p>All purchases respect Apple's Screen Time restrictions: iOS Settings → Screen Time → Content & Privacy Restrictions → iTunes & App Store Purchases.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- THIRD PARTIES -->
+  <div class="section-label">Third Parties</div>
+  <div class="section-card">
+    <div class="section-item">
+      <div class="item-icon icon-blue">🍎</div>
+      <div class="item-content">
+        <h3>Apple StoreKit Only</h3>
+        <p>The only external service we interact with is Apple App Store / StoreKit for payment processing. Apple processes payment data under their Privacy Policy: apple.com/legal/privacy</p>
+      </div>
+    </div>
+    <div class="section-item">
+      <div class="item-icon icon-green">✅</div>
+      <div class="item-content">
+        <h3>No Third-Party SDKs</h3>
+        <p>We do not use ad networks, analytics platforms, or any data-sharing services of any kind.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- LEGAL COMPLIANCE -->
+  <div class="section-label">Legal Compliance</div>
+  <div class="section-card">
+    <div class="section-item">
+      <div class="item-icon icon-green">🇺🇸</div>
+      <div class="item-content">
+        <h3>COPPA</h3>
+        <p>The app collects no personal information from children, fully complying with the Children's Online Privacy Protection Act (USA).</p>
+      </div>
+    </div>
+    <div class="section-item">
+      <div class="item-icon icon-green">🇪🇺</div>
+      <div class="item-content">
+        <h3>GDPR-K</h3>
+        <p>No registration required, no ads displayed, no behavioral tracking, no data linked to identity — fully compliant with EU GDPR requirements for children's apps.</p>
+      </div>
+    </div>
+    <div class="section-item">
+      <div class="item-icon icon-purple">👶</div>
+      <div class="item-content">
+        <h3>Apple Kids Category</h3>
+        <p>A parental gate is implemented before any action that may lead to a purchase, open an external link, or change critical settings.</p>
+      </div>
+    </div>
+  </div>
+
   <div class="section-label">Contact Us</div>
   <a href="mailto:hello@example.com" class="contact-card">
     <div class="item-icon icon-purple">✉️</div>
     <div class="contact-text">
       <h3>Have a question?</h3>
-      <p>lelyakupina@gmail.com</p>
+      <p>hello@example.com</p>
     </div>
     <div class="arrow">›</div>
   </a>

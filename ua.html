@@ -83,6 +83,27 @@
     color: var(--text-main);
   }
 
+  .done-btn {
+    background: var(--purple);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 10px 22px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(200,75,240,0.35);
+    transition: transform .15s, box-shadow .15s;
+    text-decoration: none;
+    display: inline-block;
+  }
+
+  .done-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 22px rgba(200,75,240,0.45);
+  }
+
   /* App info card */
   .app-card {
     background: var(--card-bg);
@@ -322,6 +343,7 @@
 
   <div class="header">
     <h1>Конфіденційність</h1>
+    <a href="#" class="done-btn">Готово</a>
   </div>
 
   <!-- App card -->
@@ -447,12 +469,135 @@
   </div>
 
   <!-- Contact -->
+  <!-- ПОКУПКИ В ДОДАТКУ -->
+  <div class="section-label">Покупки в додатку</div>
+  <div class="section-card">
+    <div class="section-item">
+      <div class="item-icon icon-purple">🛍️</div>
+      <div class="item-content">
+        <h3>Одноразові покупки</h3>
+        <p>5 додаткових наборів тваринок (Море, Динозаври, Транспорт, Космос, Фрукти) та гра «Шукати пару». Кожен набір — по 10 тваринок з фактами трьома мовами. Ціна кожного — $1.99.</p>
+      </div>
+    </div>
+    <div class="section-item">
+      <div class="item-icon icon-green">♾️</div>
+      <div class="item-content">
+        <h3>Назавжди на всіх пристроях</h3>
+        <p>Усі покупки непоновлювані (non-consumable): після одноразової оплати контент розблоковується назавжди на всіх Apple-пристроях з тим самим Apple ID.</p>
+      </div>
+    </div>
+    <div class="section-item">
+      <div class="item-icon icon-blue">↩️</div>
+      <div class="item-content">
+        <h3>Відновлення покупок</h3>
+        <p>Кнопка «Відновити покупки» доступна у Налаштуваннях. Вона звертається до Apple App Store і відновлює куплені набори на новому пристрої або після перевстановлення.</p>
+      </div>
+    </div>
+    <div class="section-item">
+      <div class="item-icon icon-green">👨‍👩‍👧‍👦</div>
+      <div class="item-content">
+        <h3>Family Sharing</h3>
+        <p>Куплений контент автоматично стає доступним для членів вашої родини без додаткової оплати.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ОБРОБКА ПЛАТЕЖІВ -->
+  <div class="section-label">Обробка платежів</div>
+  <div class="section-card">
+    <div class="section-item">
+      <div class="item-icon icon-blue">🍎</div>
+      <div class="item-content">
+        <h3>Тільки через Apple</h3>
+        <p>Усі платежі обробляються виключно через Apple App Store (StoreKit). Ми не отримуємо і не зберігаємо номер картки, ім'я платника, email або IP-адресу.</p>
+      </div>
+    </div>
+    <div class="section-item">
+      <div class="item-icon icon-purple">📱</div>
+      <div class="item-content">
+        <h3>Що зберігається локально</h3>
+        <p>На пристрої зберігається лише список ID куплених наборів (у UserDefaults). Жодні дані про покупки не передаються на сторонні сервери.</p>
+      </div>
+    </div>
+    <div class="section-item">
+      <div class="item-icon icon-pink">💸</div>
+      <div class="item-content">
+        <h3>Повернення коштів</h3>
+        <p>Усі refund обробляються Apple. Перейдіть на reportaproblem.apple.com → увійдіть з Apple ID → оберіть покупку та запит на повернення. Розробник не може видавати refund безпосередньо.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- БАТЬКІВСЬКИЙ КОНТРОЛЬ -->
+  <div class="section-label">Батьківський контроль</div>
+  <div class="section-card">
+    <div class="section-item">
+      <div class="item-icon icon-purple">⚙️</div>
+      <div class="item-content">
+        <h3>Захист від випадкових покупок</h3>
+        <p>Доступ до Налаштувань захищений «батьківськими воротами»: щоб відкрити меню, потрібно утримувати кнопку шестерні протягом 7 секунд.</p>
+      </div>
+    </div>
+    <div class="section-item">
+      <div class="item-icon icon-blue">📵</div>
+      <div class="item-content">
+        <h3>Screen Time</h3>
+        <p>Усі покупки підлягають Apple-параметрам обмеження: Налаштування iOS → Screen Time → Restrictions → Покупки в App Store.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ТРЕТІ СТОРОНИ -->
+  <div class="section-label">Треті сторони</div>
+  <div class="section-card">
+    <div class="section-item">
+      <div class="item-icon icon-blue">🍎</div>
+      <div class="item-content">
+        <h3>Тільки Apple StoreKit</h3>
+        <p>Єдиний зовнішній сервіс — Apple App Store / StoreKit для обробки покупок. Apple обробляє платіжні дані згідно зі своєю політикою конфіденційності: apple.com/legal/privacy</p>
+      </div>
+    </div>
+    <div class="section-item">
+      <div class="item-icon icon-green">✅</div>
+      <div class="item-content">
+        <h3>Жодних SDK третіх сторін</h3>
+        <p>Ми не використовуємо рекламні мережі, аналітику або сервіси обміну даними.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ВІДПОВІДНІСТЬ ЗАКОНОДАВСТВУ -->
+  <div class="section-label">Відповідність законодавству</div>
+  <div class="section-card">
+    <div class="section-item">
+      <div class="item-icon icon-green">🇺🇸</div>
+      <div class="item-content">
+        <h3>COPPA</h3>
+        <p>Додаток не збирає жодної персональної інформації від дітей відповідно до вимог Children's Online Privacy Protection Act (США).</p>
+      </div>
+    </div>
+    <div class="section-item">
+      <div class="item-icon icon-green">🇪🇺</div>
+      <div class="item-content">
+        <h3>GDPR-K</h3>
+        <p>Не вимагає реєстрації, не показує реклами, не відстежує поведінку, не пов'язує дані з особистістю — відповідно до регламенту ЄС у частині дітей.</p>
+      </div>
+    </div>
+    <div class="section-item">
+      <div class="item-icon icon-purple">👶</div>
+      <div class="item-content">
+        <h3>Apple Kids Category</h3>
+        <p>Реалізовано parental gate перед усіма пунктами, що можуть призвести до покупки, відкриття зовнішніх посилань або зміни критичних налаштувань.</p>
+      </div>
+    </div>
+  </div>
+
   <div class="section-label">Зв'язатись з нами</div>
   <a href="mailto:hello@example.com" class="contact-card">
     <div class="item-icon icon-purple">✉️</div>
     <div class="contact-text">
       <h3>Маєте питання?</h3>
-      <p>lelyakupina@gmail.com</p>
+      <p>hello@example.com</p>
     </div>
     <div class="arrow">›</div>
   </a>
